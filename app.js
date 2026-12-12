@@ -1243,6 +1243,11 @@ const FALLBACK_PHASE_LIBRARY = {
   version: 2,
   phase: [
     {
+      id: "kero-2day",
+      name: "Kero — 2-day gym plan (Saturday / Wednesday)",
+      file: "phase-kero-2day.json",
+    },
+    {
       id: "restart-3day",
       name: "Stage 1 quick cut — 12 weeks, 3 gym days, Kayy oats + Dina cottage cheese",
       file: "phase-restart-3day.json",

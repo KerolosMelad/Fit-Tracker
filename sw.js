@@ -1,5 +1,5 @@
 /* KeJu Fit Tracker — network-first shell; updates apply quietly */
-const CACHE = "keju-shell-v127";
+const CACHE = "keju-shell-v128";
 const SHELL = [
   "./",
   "./index.html",
@@ -13,6 +13,7 @@ const SHELL = [
   "./icon-192.png",
   "./icon-512.png",
   "./templates/packs.js",
+  "./templates/phase-kero-2day.json",
   "./templates/manifest.json",
   "./templates/phase-restart-3day.json",
   "./templates/phase-cut-weeks-3-4.json",
